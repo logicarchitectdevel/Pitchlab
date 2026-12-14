@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PITCHLAB | Football Tactical Analysis</title>
+
+    <meta name="description"
+        content="Explore football formations, tactical systems and match strategy with PITCHLAB." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Inter:wght@400;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <div class="navbar-brand-area">
+                    <a class="navbar-brand" href="#home" aria-label="PITCHLAB home">
+                        PITCH<span>LAB</span>
+                    </a>
+                </div>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#formations">Formations</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="simulator.html">Simulator</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content container">
+                <p class="hero-label">FOOTBALL TACTICAL ANALYSIS</p>
+                <h1>UNDERSTAND<br />THE GAME.</h1>
+                <p class="hero-description">
+                    Explore football formations, compare tactical approaches and
+                    discover how strategy shapes the game.
+                </p>
+                <a href="simulator.html" class="btn btn-success hero-button">
+                    EXPLORE THE SIMULATOR
+                </a>
+            </div>
+        </section>
+
+        <section class="home-intro container">
+            <div class="section-heading">
+                <p class="section-label">THE SCIENCE BEHIND FOOTBALL</p>
+                <h2>MORE THAN JUST A FORMATION.</h2>
+                <p>
+                    Football is a game of decisions, positioning and strategy. Discover
+                    how different tactical systems shape the way teams play.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <h3>FORMATIONS</h3>
+                        <p>
+                            Explore different football formations and understand their
+                            structure.
+                        </p>
+                        <a href="#formations">EXPLORE FORMATIONS →</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <h3>TACTICAL ANALYSIS</h3>
+                        <p>
+                            Discover how playing styles influence positioning and team
+                            performance.
+                        </p>
+                        <a href="#insightModal" data-bs-toggle="modal">LEARN MORE →</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <h3>SIMULATOR</h3>
+                        <p>
+                            Compare two tactical systems and explore their potential
+                            advantages.
+                        </p>
+                        <a href="simulator.html">TRY THE SIMULATOR →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="formation-showcase" id="formations">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-label">FIND YOUR SHAPE</p>
+                    <h2>FOUR WAYS TO PLAY.</h2>
+                    <p>Explore the structure behind four of football's most recognizable systems.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-xl-3">
+                        <article class="feature-card formation-preview">
+                            <h3>4-3-3</h3>
+                            <p>A front three brings width, pace and multiple attacking routes.</p>
+                            <button class="formation-open" type="button" data-bs-toggle="modal"
+                                data-bs-target="#formationModal" data-formation="433">VIEW FORMATION</button>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3">
+                        <article class="feature-card formation-preview">
+                            <h3>4-2-3-1</h3>
+                            <p>Two holding midfielders support a creative line behind one striker.</p>
+                            <button class="formation-open" type="button" data-bs-toggle="modal"
+                                data-bs-target="#formationModal" data-formation="4231">VIEW FORMATION</button>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3">
+                        <article class="feature-card formation-preview">
+                            <h3>3-5-2</h3>
+                            <p>Wing-backs add width while three central midfielders contest the middle.</p>
+                            <button class="formation-open" type="button" data-bs-toggle="modal"
+                                data-bs-target="#formationModal" data-formation="352">VIEW FORMATION</button>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3">
+                        <article class="feature-card formation-preview">
+                            <h3>4-4-2</h3>
+                            <p>Two banks of four support a balanced midfield and a two-player attack.</p>
+                            <button class="formation-open" type="button" data-bs-toggle="modal"
+                                data-bs-target="#formationModal" data-formation="442">VIEW FORMATION</button>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="modal fade" id="formationModal" tabindex="-1" aria-labelledby="formationModalTitle"
+            aria-hidden="true">
+            <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content formation-modal">
+                    <div class="modal-header">
+                        <div>
+                            <p class="formation-modal-label">TACTICAL BREAKDOWN</p>
+                            <h2 class="modal-title" id="formationModalTitle">FORMATION</h2>
+                        </div>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                            aria-label="Close formation details"></button>
+                    </div>
+                    <div class="modal-body" id="formationModalContent" aria-live="polite"></div>
+                    <div class="modal-footer">
+                        <button type="button" class="insight-close" data-bs-dismiss="modal">CLOSE</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="quick-insight container">
+            <button class="insight-button" data-bs-toggle="modal" data-bs-target="#insightModal">
+                QUICK TACTICAL INSIGHT
+            </button>
+        </section>
+
+        <div class="modal fade" id="insightModal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content insight-modal">
+                    <div class="modal-header">
+                        <h5 class="modal-title">TACTICAL INSIGHT</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+
+                    <div class="modal-body">
+                        <h3>Why does formation matter?</h3>
+                        <p>
+                            A formation defines how players are positioned on the pitch. It
+                            influences defensive organization, attacking options and the way
+                            a team controls space.
+                        </p>
+                    </div>
+
+                    <div class="modal-footer">
+                        <button type="button" class="insight-close" data-bs-dismiss="modal">
+                            GOT IT
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="site-footer-about">
+                <a class="footer-brand" href="#home" aria-label="PITCHLAB home">PITCH<span>LAB</span></a>
+                <p>PITCHLAB makes football tactics easier to explore through clear formation guides and practical analysis.</p>
+            </div>
+            <nav class="site-footer-nav" aria-label="Footer navigation">
+                <a href="#home">HOME</a>
+                <a href="#formations">FORMATIONS</a>
+                <a href="simulator.html">SIMULATOR</a>
+            </nav>
+            <p class="site-footer-copyright">© 2026 PITCHLAB. Football tactics, made clear.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
